@@ -61,9 +61,12 @@ The query to see all teh nodes and relation ship together can be queried through
 The image of graphical representation from Neo4j is given below:
 
 ![alt text](image-1.png)\
-Figure b. The nodes and relations
+Figure b. The nodes and relations\
 
+Similarly, the single bus route and teh connected stations with their relationships can be done using a query listed below. This query corresponds to the D2 Bus route.\
 
+![alt text](image-6.png)\
+Figure c. The nodes and relationships for bus route D2
 2. statistics.py
 
 The file statistics.py is alo executed in terminal and teh results of which are given below:
