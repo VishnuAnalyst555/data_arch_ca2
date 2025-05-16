@@ -109,12 +109,12 @@ Station connectivity (top 5):\
 Checking for unconnected stations\
 All stations are connected.\
 
-The visualizations developed are given below:
-![alt text](image-2.png)
-Figure 1. Bar Chart showing no. of relations by bus route
+The visualizations developed are given below:\
+![alt text](image-2.png)\
+Figure 1. Bar Chart showing no. of relations by bus route\
 
-![alt text](image-3.png)
-Figure 2. Pie chart showing the distribution of relationships with respect tot eh bus routes
+![alt text](image-3.png)\
+Figure 2. Pie chart showing the distribution of relationships with respect to the bus routes\
 
 3. planner.py 
 
@@ -125,7 +125,7 @@ Followig to this, the visualization of the time to travel will also be displayed
 
 C:\Users\vishn\OneDrive\Desktop\arch>python planner.py
 
-=== Drogheda Bus Route Planner ===
+=== Drogheda Bus Route Planner ===\
 
 Creating graph projection\
 
@@ -208,13 +208,13 @@ Selected destination: Castle Glen (ID: 23)\
 Prefer single bus route? (y/n, default: n): y\
 No path found between the specified stations.\
 
-![alt text](image-4.png)
+![alt text](image-4.png)\
 
 Figure 3. The image showing the screen shot of output from the table giving the stops and required time duration. The total time for travel within this nodes(stations ) are also provided above the table.
 The image showing the time for travel is also provided below:
 
-![alt text](image-5.png)
-Figure 4. The image showing the duration for teh travel betwee the origin station Rowan Heights adn Destination station: Castle Glen
+![alt text](image-5.png)\
+Figure 4. The image showing the duration for the travel betwee the origin station Rowan Heights adn Destination station: Castle Glen
 
 ## Conclusion
 The route planner for the Drogheda Town Bus service was prepared using Neo4j and the same is statistically analyzed and the optimum path finder between the two stations are also found out. The time duration for the same and the change in bus with the total time duration for the travel was also found out with the path. This will also help the users to see the possibility of single or multiple bus for their travel purpose.
