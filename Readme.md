@@ -28,7 +28,8 @@
 The dataset for the project was selected from the transport Ireland website, the link of which is given below:
 https://www.transportforireland.ie/plan-a-journey/network-maps/drogheda-town-bus-services/
 
-![alt text](image.png)
+![alt text](image.png)\
+Figure a. The route map of Drogheda town bus service
 
 The original image file of same is also available in the git repository.
 
@@ -59,7 +60,8 @@ The query to see all teh nodes and relation ship together can be queried through
 **RETURN start, r, end**
 The image of graphical representation from Neo4j is given below:
 
-![alt text](image-1.png)
+![alt text](image-1.png)\
+Figure b. The nodes and relations
 
 
 2. statistics.py
