@@ -48,7 +48,7 @@ def find_shortest_path(source_id, target_id, single_route=False):
     """Find shortest path, optionally preferring single bus route."""
     try:
         if single_route:
-            # Find path with minimal route changes (prefer single route)
+            # shortest path with single bus route
             records, _, _ = driver.execute_query(
                 """
                 MATCH (source:Station {id: $source_id}), (target:Station {id: $target_id})
@@ -71,7 +71,7 @@ def find_shortest_path(source_id, target_id, single_route=False):
                 target_id=target_id
             )
         else:
-            # Find shortest path allowing multiple routes
+            # shortest path allowing multiple routes
             records, _, _ = driver.execute_query(
                 """
                 MATCH (source:Station {id: $source_id}), (target:Station {id: $target_id})
@@ -179,7 +179,7 @@ def visualize_path(path_df, source_name, target_name):
 def main():
     print("\n=== Drogheda Bus Route Planner ===")
     
-    # 1. Create graph projection
+    # graph projection
     print("\nCreating graph projection")
     try:
         driver.execute_query(
@@ -196,20 +196,20 @@ def main():
         driver.close()
         return
 
-    # 2. List stations
+    # showing the list of stations to teh user to select from it as the exact name is prefered
     stations = list_stations()
     if not stations:
         print("Cannot proceed without station data.")
         driver.close()
         return
 
-    # 3. Get user input
+    # getting the input from the user
     print("\nEnter station names or IDs (or 'quit' to exit).")
     print("Use '--id' after input to specify IDs (e.g., '1 --id').")
     
     while True:
-        # Origin
-        origin_input = input("\nOrigin station: ").strip()
+        
+        origin_input = input("\nOrigin station: ").strip() #ensuring the proper origin station 
         if origin_input.lower() == 'quit':
             break
         
@@ -218,12 +218,12 @@ def main():
         
         try:
             source_id, source_name = validate_station(origin, by_name=not by_id)
-            print(f"Selected origin: {source_name} (ID: {source_id})")
+            print(f"Selected origin: {source_name} (ID: {source_id})") #printing the selected station with its id
         except ValueError as e:
             print(f"Error: {str(e)}")
             continue
 
-        # Destination
+        # similar to the above destination station 
         dest_input = input("Destination station: ").strip()
         if dest_input.lower() == 'quit':
             break
@@ -238,27 +238,26 @@ def main():
             print(f"Error: {str(e)}")
             continue
 
-        # Route preference
+        # asking the user whether single bus or connection busses
         route_pref = input("\nPrefer single bus route? (y/n, default: n): ").strip().lower()
         single_route = route_pref == 'y'
 
-        # 4. Find shortest path
+        # finding the shortest path using the function defined above
         path_df = find_shortest_path(source_id, target_id, single_route=single_route)
 
-        # 5. Save preferred route
+        # prefered route is stored
         if path_df is not None:
             save_preferred_route(source_id, target_id, single_route=single_route)
 
-        # 6. Visualize path
+        # visualizing using the function defined above for the bar chart
         if path_df is not None:
             visualize_path(path_df, source_name, target_name)
 
-        # Ask to continue
         cont = input("\nPlan another route? (y/n, default: y): ").strip().lower()
         if cont == 'n':
             break
 
-    # 7. Clean up graph projection
+    # clearing the existing projections 
     print("\nCleaning up graph projection")
     try:
         driver.execute_query("CALL gds.graph.drop('busNetwork')")
@@ -266,7 +265,7 @@ def main():
         print(f"Error dropping graph projection: {str(e)}")
 
     driver.close()
-    print("✅ Route planning complete.")
+    print(" Route planning complete.")
 
 if __name__ == "__main__":
     main()
