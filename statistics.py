@@ -106,4 +106,4 @@ else:
     print("All stations are connected")
 
 driver.close()
-print("Statistics complete")
+print("Statistical Analysis completed")
