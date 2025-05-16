@@ -1,0 +1,65 @@
+id,name,zone,type,landmark
+1,Drogheda Bus Station,1,principal,Transport Hub
+2,Drogheda West Street,1,regular,Town Center
+3,St. Peters Church,1,regular,Religious Site
+4,Dominick Street opp Church,1,regular,
+5,St. Finians Park,1,regular,Residential
+6,Rowan Heights,1,regular,Residential
+7,Mary Street,1,regular,Town Center
+8,Dublin Road Bryanstown,2,regular,
+9,Dublin Road Bryanstown Village,2,regular,
+10,Dublin Road Black Bull,2,regular,Pub
+11,Dublin Road Five Oaks,2,regular,
+12,Dublin Road Deepforde,2,regular,
+13,Dublin Road Moorehall Lodge,2,regular,
+14,Colpe Road,2,regular,
+15,St. Mary's Hospital,2,regular,Hospital
+16,Scotch Hall,1,principal,Shopping Centre
+17,Weirhope,2,regular,
+18,Drogheda Grammar School,2,regular,School
+19,Tower Cross,3,regular,
+20,Mornington Court,3,regular,(Westbound only)
+21,Mornington Coney Hall,3,regular,
+22,Donacarney,3,regular,
+23,Castle Glen,3,regular,
+24,Eastham Road,3,regular,
+25,The Cloisters/Village Hotel,3,regular,Hotel
+26,Bettystown McDonaghs Pub/Tesco,3,regular,Pub/Supermarket
+27,Bettystown Neptune Hotel,3,regular,Hotel
+28,Golf Links Road,3,regular,
+29,Fairways Lawn,3,regular,
+30,Bettystown Brookside,3,regular,
+31,Laytown Church,4,regular,Religious Site
+32,Laytown Inse Bay/Race Track,4,regular,Race Course
+33,Laytown Creevelea House,4,regular,
+34,Laytown Meadowview,4,regular,
+35,Marion Park Costcutter Shop,4,regular,Convenience Store
+36,Ballsgrove No 230,1,regular,
+37,Drogheda opp Hillview Estate,1,regular,
+38,Fishermanswarf,1,regular,
+39,Upper Mell,1,regular,
+40,Drogheda Institute of Further Education,1,regular,College
+41,Ballymakenny College,1,regular,School
+42,Moneymore No 7,1,regular,
+43,Bothar Brugha Cross Lane,1,regular,
+44,Drogheda Hospital,1,principal,Hospital
+45,Shamrock Villas,1,regular,
+46,Crushrod Avenue,1,regular,
+47,Grennan's Bar,1,regular,Pub
+48,Newfoundwell Road,1,regular,
+49,St. Joseph's School,1,regular,School
+50,Aston Entrance,1,regular,
+51,Cherrywood Drive,1,regular,
+52,Termonabbey George's Street,1,regular,
+53,North Road Mother Hughes,1,regular,
+54,North Road Smiths,1,regular,
+55,North Road Petrol Station,1,regular,
+56,Brookville No 7,1,regular,
+57,Hardman's Garden,1,regular,
+58,Termonabbey Aston Village,1,regular,
+59,Presentation School,1,regular,School
+60,Newtown Road Convent School,1,regular,School
+61,Scarlet Street Old Fire Station,1,regular,
+62,Drogheda M1 Retail Park,1,regular,Shopping
+63,Rathmullen Road opp Playground,1,regular,
+64,Southgate Shopping Centre,1,principal,Shopping Centre
