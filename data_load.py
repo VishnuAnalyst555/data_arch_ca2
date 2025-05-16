@@ -9,11 +9,11 @@ driver = GraphDatabase.driver(URI, auth=AUTH)
 driver.verify_connectivity()
 print(f"Connected to Neo4j at {URI}")
 
-# 1. Clear existing graph
+# clean by deleting the existing graphs
 summary = driver.execute_query("MATCH (n) DETACH DELETE n").summary
 print(f"Cleared graph: {summary.counters.nodes_deleted} nodes deleted")
 
-# 2. Load and create Station nodes
+# station creation and loading
 stations = pd.read_csv("stations.csv")
 print(f"Loading {len(stations)} stations")
 
@@ -35,7 +35,7 @@ for _, row in stations.iterrows():
         landmark=row['landmark'] if pd.notna(row['landmark']) else ''
     )
 
-# 3. Load and create Line nodes
+# line creationn and loading
 lines = pd.read_csv("lines.csv")
 print(f"Loading {len(lines)} lines")
 
@@ -51,7 +51,7 @@ for _, row in lines.iterrows():
         name=row['name']
     )
 
-# 4. Load and create ROUTE relationships
+# connections between stations creation and loading
 connections = pd.read_csv("connections.csv")
 valid_stations = set(stations['id'])
 valid_lines = set(lines['line'])
@@ -88,7 +88,7 @@ for _, row in connections.iterrows():
 
 print(f"Loaded {len(connections) - skipped} ROUTE relationships, skipped {skipped}")
 
-# 5. Check for unconnected stations
+# unconnected stations are checked 
 records, _, _ = driver.execute_query(
     """
     MATCH (n:Station)
